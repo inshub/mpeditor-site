@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 20% 98%;
+    --foreground: 20 10% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 14%;
+
+    --primary: 20 10% 14%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 100%;
+    --secondary-foreground: 20 10% 14%;
+
+    --muted: 30 8% 95%;
+    --muted-foreground: 25 5% 56%;
+
+    --accent: 10 50% 97%;
+    --accent-foreground: 8 12% 43%;
+
+    --destructive: 0 55% 62%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 91%;
+    --input: 30 12% 85%;
+    --ring: 25 5% 45% / 0.18;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 30 10% 97%;
+    --sidebar-foreground: 20 10% 14%;
+    --sidebar-primary: 20 10% 14%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 8% 95%;
+    --sidebar-accent-foreground: 20 10% 14%;
+    --sidebar-border: 30 15% 91%;
+    --sidebar-ring: 25 5% 45% / 0.18;
+  }
+
+  .dark {
+    --background: 20 8% 9%;
+    --foreground: 25 20% 93%;
+
+    --card: 20 8% 13%;
+    --card-foreground: 25 20% 93%;
+
+    --popover: 20 8% 13%;
+    --popover-foreground: 25 20% 93%;
+
+    --primary: 25 20% 93%;
+    --primary-foreground: 20 8% 9%;
+
+    --secondary: 20 8% 13%;
+    --secondary-foreground: 25 20% 93%;
+
+    --muted: 20 6% 17%;
+    --muted-foreground: 20 5% 56%;
+
+    --accent: 18 8% 19%;
+    --accent-foreground: 25 20% 93%;
+
+    --destructive: 0 55% 62%;
+    --destructive-foreground: 20 8% 9%;
+
+    --border: 25 10% 15%;
+    --input: 25 10% 17%;
+    --ring: 25 20% 93% / 0.2;
+
+    --sidebar-background: 20 8% 10%;
+    --sidebar-foreground: 25 20% 93%;
+    --sidebar-primary: 25 20% 93%;
+    --sidebar-primary-foreground: 20 8% 9%;
+    --sidebar-accent: 20 6% 15%;
+    --sidebar-accent-foreground: 25 20% 93%;
+    --sidebar-border: 20 6% 15%;
+    --sidebar-ring: 25 20% 93% / 0.2;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  }
+}
