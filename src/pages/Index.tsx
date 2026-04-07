@@ -132,12 +132,12 @@ const Index = () => {
         跳到主要内容
       </a>
 
-      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-md animate-in fade-in duration-500">
+      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-md">
         <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
-          <a href="/" className="flex items-center gap-2.5 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+          <button onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="flex items-center gap-2.5 transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background" aria-label="滚动到顶部">
             <img src={logo} alt="mpeditor" className="h-7 w-7 rounded-lg" />
             <span className="font-semibold tracking-tight text-foreground">mpeditor</span>
-          </a>
+          </button>
 
           <nav className="sm:hidden" />
 
@@ -179,7 +179,7 @@ const Index = () => {
       <main id="main-content">
         <section id="download" className="relative overflow-hidden px-6 pb-16 pt-16 lg:pb-24 lg:pt-24">
           <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-            <div className="animate-in fade-in slide-in-from-bottom-6 duration-700 delay-200">
+            <div>
               <div className="inline-flex items-center gap-2 rounded-full border bg-card/50 px-4 py-2 text-sm text-muted-foreground backdrop-blur-sm">
                 <img src={logo} alt="mpeditor" className="h-5 w-5 rounded-md" fetchPriority="high" />
                 面向公众号创作者的桌面编辑器
@@ -230,7 +230,7 @@ const Index = () => {
               </div>
             </div>
 
-            <div className="relative animate-in fade-in zoom-in-95 duration-1000 delay-500">
+            <div className="relative">
               <div className="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-primary/5 via-transparent to-primary/5 opacity-40 blur-2xl" />
               <div className="relative rounded-3xl border border-border/50 bg-card p-2 shadow-2xl ring-1 ring-border/50 transition-transform duration-500 hover:rotate-1">
                 <div className="overflow-hidden rounded-2xl bg-muted/20 aspect-[16/10]">
