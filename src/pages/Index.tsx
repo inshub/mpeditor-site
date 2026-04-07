@@ -80,7 +80,7 @@ const highlights = [
 ];
 
 
-const latestVersion = "v0.1.0";
+const latestVersion = "v1.0.0";
 const focusRingClass =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
@@ -139,9 +139,7 @@ const Index = () => {
             <span className="font-semibold tracking-tight text-foreground">mpeditor</span>
           </a>
 
-          <nav className="hidden items-center gap-8 text-sm font-medium text-muted-foreground sm:flex">
-            <button type="button" aria-label="跳转到功能介绍区域" onClick={scrollToFeatures} className={`transition-colors hover:text-foreground ${focusRingClass}`}>主要功能</button>
-          </nav>
+          <nav className="sm:hidden" />
 
           <div className="hidden items-center gap-3 sm:flex">
             <ThemeToggle />
@@ -166,9 +164,6 @@ const Index = () => {
                 <div className="mt-8 grid gap-3">
                   <SheetClose asChild>
                     <button type="button" onClick={scrollToDownload} className={`rounded-xl border bg-card px-4 py-3 text-left text-sm ${focusRingClass}`}>下载</button>
-                  </SheetClose>
-                  <SheetClose asChild>
-                    <button type="button" onClick={scrollToFeatures} className={`rounded-xl border bg-card px-4 py-3 text-left text-sm ${focusRingClass}`}>功能</button>
                   </SheetClose>
                 </div>
                 <div className="mt-6 rounded-xl bg-accent/70 p-4">
