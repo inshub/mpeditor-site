@@ -80,7 +80,6 @@ const highlights = [
 ];
 
 
-const latestVersion = "v1.0.0";
 const focusRingClass =
   "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
 
@@ -166,10 +165,6 @@ const Index = () => {
                     <button type="button" onClick={scrollToDownload} className={`rounded-xl border bg-card px-4 py-3 text-left text-sm ${focusRingClass}`}>下载</button>
                   </SheetClose>
                 </div>
-                <div className="mt-6 rounded-xl bg-accent/70 p-4">
-                  <p className="text-xs text-muted-foreground">当前版本</p>
-                  <p className="mt-1 text-sm font-semibold text-foreground">{latestVersion}</p>
-                </div>
               </SheetContent>
             </Sheet>
           </div>
@@ -226,7 +221,7 @@ const Index = () => {
 
               <div className="mt-6 flex items-center gap-2 text-xs text-muted-foreground/60">
                 <ShieldCheck size={14} />
-                安全可信 · 开源透明 · 最新版本 {latestVersion}
+                安全可信 · 开源透明
               </div>
             </div>
 
@@ -332,7 +327,7 @@ const Index = () => {
               </Button>
             </div>
             <p className="mt-6 text-xs text-muted-foreground/60">
-              当前版本 {latestVersion} · 支持 macOS & Windows
+              支持 macOS & Windows
             </p>
           </div>
         </section>
